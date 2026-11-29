@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0621-task-scheduler) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0881-boats-to-save-people) |
@@ -487,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0624-maximum-distance-in-arrays) |
@@ -790,6 +793,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0561-array-partition) |
 | [1833-maximum-ice-cream-bars](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/1833-maximum-ice-cream-bars) |
 ## Hungarian Algorithm
 |  |
