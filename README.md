@@ -810,4 +810,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0976-largest-perimeter-triangle) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Hraj24/Leet_code-Hraj24-/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
